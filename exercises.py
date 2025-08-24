@@ -162,4 +162,34 @@ def weather_advice():
         print("Wear light clothing.")
 
 # Call the function
-weather_advice()
+# weather_advice()
+
+
+
+
+# Write a Python script named `fizz_buzz` that prints numbers from 1 to 50, but:
+# - For multiples of 3, print "Fizz" instead of the number.
+# - For multiples of 5, print "Buzz" instead of the number.
+# - For multiples of BOTH 3 and 5, print "FizzBuzz".
+#
+# Requirements:
+# - Use a loop to iterate through numbers from 1 to 50.
+# - Use conditional statements to check divisibility.
+# - Print each result on a new line.
+#
+# Hints:
+# - Use the modulo operator `%` to check if a number is divisible by another.
+# - Check for multiples of BOTH 3 and 5 first to avoid missing them.
+#
+def fizz_buzz():
+    # Your loop and condition logic goes here
+    for i in range(1, 50, 1):
+        if i % 3 == 0:
+            print("Fizz")
+        elif i % 5 == 0:
+            print("Buzz")
+        else:
+            print(i)
+
+# Call the function
+fizz_buzz()
