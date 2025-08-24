@@ -192,4 +192,4 @@ def fizz_buzz():
             print(i)
 
 # Call the function
-fizz_buzz()
+# fizz_buzz()
